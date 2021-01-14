@@ -1,0 +1,14 @@
+# Literate programming
+
+This is a compilation of resources on **literate programming** available on the internet. 
+
+## Talks by Donald Knuth
+
+* Course where he discusses literate programming by reviewing his students reports:
+  * [youtube (part 1)](https://www.youtube.com/watch?v=U8LttJ1rvWI) 
+  * [youtube (part 2)](https://www.youtube.com/watch?v=ObxmXC2NCMA)
+
+## Paper on WEB
+
+* Original paper which describes WEB: [literateprogramming.com](http://literateprogramming.com/knuthweb.pdf)
+* Great review of the paper by Vivek Haldar: [youtube](https://www.youtube.com/watch?v=lSVQ5KQ_jM4&feature=emb_title)
