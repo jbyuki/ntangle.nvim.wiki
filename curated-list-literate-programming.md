@@ -1,5 +1,3 @@
-# Literate programming
-
 This is a compilation of resources on **literate programming** available on the internet. 
 
 ## Talks by Donald Knuth
