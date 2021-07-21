@@ -10,3 +10,4 @@ This is a compilation of resources on **literate programming** available on the 
 
 * Original paper which describes WEB: [literateprogramming.com](http://literateprogramming.com/knuthweb.pdf)
 * Great review of the paper by Vivek Haldar: [youtube](https://www.youtube.com/watch?v=lSVQ5KQ_jM4&feature=emb_title)
+* Literate programming by Van Wyk, Christopher J. (1987) [cs.upc.edu](https://www.cs.upc.edu/~eipec/pdf/p583-van_wyk.pdf)
