@@ -10,3 +10,7 @@ This is a compilation of resources on **literate programming** available on the 
 
 * Original paper which describes WEB: [literateprogramming.com](http://literateprogramming.com/knuthweb.pdf)
 * Great review of the paper by Vivek Haldar: [youtube](https://www.youtube.com/watch?v=lSVQ5KQ_jM4&feature=emb_title)
+
+## literateprograms.org
+
+A wiki where every program is written in the literate programming style : [literateprograms.org](https://literateprograms.org/)
