@@ -14,3 +14,12 @@ This is a compilation of resources on **literate programming** available on the 
 ## literateprograms.org
 
 A wiki where every program is written in the literate programming style : [literateprograms.org](https://literateprograms.org/)
+
+## Modern Tools for literate programming
+
+| Name |  Weave | Tangle | Recursive Tangle | Examples |
+|------|--------|--------|------------------|---------|
+| [srcweave](https://github.com/justinmeiners/srcweave) | ✅ | ✅ | ✅ | [1](https://github.com/justinmeiners/srcweave/blob/master/tests/hello/hello.lit) [2](https://www.jmeiners.com/lc3-vm/) |
+| jupyter |  ✅ | ✅ |  | |
+| [ntangle.nvim](https://github.com/jbyuki/ntangle.nvim) | | ✅ | ✅ | [1](https://github.com/jbyuki/ntangle.nvim/blob/master/src/core/tangle.lua.t) |
+| [Literate](https://github.com/zyedidia/Literate) |  ✅ | ✅ | ✅ | [1](https://zyedidia.github.io/literate/literate-source/) |
