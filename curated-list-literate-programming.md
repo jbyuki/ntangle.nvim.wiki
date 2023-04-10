@@ -23,3 +23,4 @@ A wiki where every program is written in the literate programming style : [liter
 | jupyter |  ✅ | ✅ |  | |
 | [ntangle.nvim](https://github.com/jbyuki/ntangle.nvim) | | ✅ | ✅ | [1](https://github.com/jbyuki/ntangle.nvim/blob/master/src/core/tangle.lua.t) |
 | [Literate](https://github.com/zyedidia/Literate) |  ✅ | ✅ | ✅ | [1](https://zyedidia.github.io/literate/literate-source/) |
+| [neorg](https://github.com/nvim-neorg/neorg) ||✅ || [1](https://github.com/nvim-neorg/neorg/wiki/Tangling) |
