@@ -3,7 +3,7 @@ The goal is to have full support for [ntangle.nvim](https://github.com/jbyuki/nt
 ![Screenshot 2024-08-04 204429](https://github.com/user-attachments/assets/de762efd-a517-4005-9a8c-9329985c537d)
 > LSP and syntax highlighting directly in the literate programming file
 
-To archieve this [ntangle-inc.nvim](https://github.com/jbyuki/ntangle-inc.nvim.git) provides **incremental tangling**. The main idea is to use hidden buffers that are tangled each time the literate buffer is modified. All the analysis (ex. LSP) is done on those hidden buffers and the result is displayed back in the `.t2` file buffer. 
+To archieve this [ntangle-inc.nvim](https://github.com/jbyuki/ntangle-inc.nvim.git) provides **incremental tangling**. The main idea is to use hidden buffers that are tangled each time the literate buffer is modified. All the analysis (ex. LSP) is done on those hidden buffers and the result is displayed back.
 
 ```
       ┌───────────┐                                      ┌─────────┐
