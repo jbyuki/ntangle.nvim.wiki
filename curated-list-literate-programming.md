@@ -2,19 +2,19 @@ This is a compilation of resources on **literate programming** available on the 
 
 ## Talks by Donald Knuth
 
-* Course where Donald Knuth discusses literate programming by reviewing students reports:
+* Course where Donald Knuth discusses literate programming by reviewing students reports (1987):
   * [youtube (part 1)](https://www.youtube.com/watch?v=U8LttJ1rvWI) 
   * [youtube (part 2)](https://www.youtube.com/watch?v=ObxmXC2NCMA)
 
 
 ## Paper on WEB
 
-* Original paper which describes WEB: [literateprogramming.com](http://literateprogramming.com/knuthweb.pdf)
-* Great review of the paper by Vivek Haldar: [youtube](https://www.youtube.com/watch?v=lSVQ5KQ_jM4&feature=emb_title)
+* Original paper which describes WEB (1984): [literateprogramming.com](http://literateprogramming.com/knuthweb.pdf)
+* Great review of the paper by Vivek Haldar (2021): [youtube](https://www.youtube.com/watch?v=lSVQ5KQ_jM4&feature=emb_title)
 
 ## Posts on literate programming
 
-* What even is "literate programming"? by Alex Nelson [github.io](https://pqnelson.github.io/2024/05/29/literate-programming.html)
+* What even is "literate programming"? by Alex Nelson (2024): [github.io](https://pqnelson.github.io/2024/05/29/literate-programming.html)
 
 ## literateprograms.org
 
